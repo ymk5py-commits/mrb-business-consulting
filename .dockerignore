@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.vercel
+.claude
+.impeccable
+.hallmark
+.env*
+*.tsbuildinfo
+docs
+marca
+Portafolio
+Propuestas
+Reuniones
+Marca MRB*
+*.pptx
+*.pdf
